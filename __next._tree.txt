@@ -1,0 +1,3 @@
+:HL["/otklik-demo/_next/static/css/6f5d32158eb42332.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"xzJpVR-uuxWkx_YeZrkOa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
