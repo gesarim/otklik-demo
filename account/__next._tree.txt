@@ -1,5 +1,5 @@
-:HL["/otklik-demo/_next/static/css/79aa3297f8bcb49b.css","style"]
+:HL["/otklik-demo/_next/static/css/f617dd456fca5dae.css","style"]
 :HL["/otklik-demo/_next/static/css/9a28b5a7ea5dff0f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"account","h":96,"c":"$Q2"}]]
-0:{"b":"ScobKvQM0Vmvs17o1IbDH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EyuFVii5Ozb62vg4w_bFx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
