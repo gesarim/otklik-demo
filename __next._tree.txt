@@ -1,3 +1,4 @@
-:HL["/otklik-demo/_next/static/css/bbfd934b64c56f74.css","style"]
+:HL["/otklik-demo/_next/static/css/cdf6d807f3594ecb.css","style"]
+:HL["/otklik-demo/_next/static/css/80cf23b206b5eaf1.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"l6_jM39fqNGjSt8stlEW0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8OTIkfGISySefLzm5VTb0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
